@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const getMonthName = require("./test");
+const getMonthName = require("./Quiz");
 
 test("returns January for 1", () => {
   assert.equal(getMonthName(1), "January");
