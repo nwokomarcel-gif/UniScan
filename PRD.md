@@ -108,12 +108,10 @@ Still to work out: how many students might scan at once in our biggest hall, how
 - **Students without smartphones:** lecturer manual override.
 - **School approval:** ask for a small pilot in one department.
 
+
 ## 9. Next Steps
 
 1. Interview a few lecturers and check our assumptions
 2. Choose the technology and design the database and API
 3. Build the MVP, then test it by trying to cheat it
 4. Pilot in one class and collect feedback
-
-
-
